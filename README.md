@@ -25,3 +25,5 @@ Messages are limited to 4096 bytes. ChaCha20 alone provides no authentication.
 
 ## References
 RFC 7539 (ChaCha20); FIPS 180-4 (SHA-256). Expected test values from OpenSSL and Python hashlib.
+
+**Live demo:** https://jpaul7421.github.io/cryptocore/web/
