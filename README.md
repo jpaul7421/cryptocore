@@ -17,6 +17,7 @@ Saved output is in `results/`.
 - `tests/`: test suite
 - `asm/`: generated assembly programs
 - `results/`: saved test and demo output
+- `web/`: browser demo. Open `web/index.html`.
 
 ## Limitations
 Cycle counts come from an assumed latency model, not a hardware design. No pipeline or hazard model.
