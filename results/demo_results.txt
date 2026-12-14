@@ -1,0 +1,33 @@
+EXAMPLE 1: ChaCha20 encryption (RFC 7539 section 2.4.2)
+Input:    Ladies and Gentlemen of the class of '99: If I could offer you only one tip for the future, sunscreen would be it.
+Expected: 6e2e359a2568f98041ba0728dd0d6981e97e7aec1d4360c20a27afccfd9fae0bf91b65c5524733ab8f593dabcd62b3571639d624e65152ab8f530c359f0861d807ca0dbf500d6a6156a38e088a22b65e52bc514d16ccf806818ce91ab77937365af90bbf74a35be6b40b8eedf2785e42874d
+Actual:   6e2e359a2568f98041ba0728dd0d6981e97e7aec1d4360c20a27afccfd9fae0bf91b65c5524733ab8f593dabcd62b3571639d624e65152ab8f530c359f0861d807ca0dbf500d6a6156a38e088a22b65e52bc514d16ccf806818ce91ab77937365af90bbf74a35be6b40b8eedf2785e42874d
+Match: YES
+  base ISA     program= 204 words  instructions=  2169  cycles=  2169
+  with QR      program= 116 words  instructions=   409  cycles=   889
+  speedup 2.44x
+
+EXAMPLE 2: SHA-256 hash
+Input:    "abc"
+Expected: ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+Actual:   ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad
+Match: YES
+  base ISA     program= 133 words  instructions=  3497  cycles=  3497
+  with SIG     program= 111 words  instructions=  2313  cycles=  2313
+  speedup 1.51x
+
+QR latency sweep (ChaCha20, same message)
+  latency  1: 5.30x
+  latency  2: 3.81x
+  latency  4: 2.44x
+  latency  6: 1.79x
+  latency  8: 1.42x
+  latency 12: 1.00x
+  latency 16: 0.77x
+
+SIG latency sweep (SHA-256 "abc")
+  latency  1: 1.51x
+  latency  2: 1.38x
+  latency  4: 1.17x
+  latency  6: 1.02x
+  latency  8: 0.90x

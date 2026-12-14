@@ -1,0 +1,23 @@
+ 1. PASS  ChaCha20: RFC 7539 2.4.2 message (114 bytes, 2 blocks)
+ 2. PASS  ChaCha20: empty message
+ 3. PASS  ChaCha20: 1 byte
+ 4. PASS  ChaCha20: exactly 64 bytes
+ 5. PASS  ChaCha20: 65 bytes (crosses block boundary)
+ 6. PASS  ChaCha20: 200 bytes (4 blocks)
+ 7. PASS  ChaCha20: decrypt(encrypt(x)) == x
+ 8. PASS  SHA-256: empty string
+ 9. PASS  SHA-256: "abc"
+10. PASS  SHA-256: 55 bytes (largest 1-block message)
+11. PASS  SHA-256: 56 bytes (padding forces 2nd block)
+12. PASS  SHA-256: 1000 bytes (16 blocks)
+13. PASS  CPU: ADD wraps at 32 bits
+14. PASS  CPU: r0 stays zero
+15. PASS  CPU: ROL amount is taken mod 32
+16. PASS  Assembler: unknown instruction rejected
+17. PASS  Assembler: register r32 rejected
+18. PASS  Assembler: missing operand rejected
+19. PASS  Assembler: QR with repeated register rejected
+20. PASS  CPU: bad SIG selector rejected
+21. PASS  CPU: out-of-range memory access rejected
+
+21/21 tests passed
